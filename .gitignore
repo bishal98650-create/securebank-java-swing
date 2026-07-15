@@ -1,0 +1,22 @@
+# Maven generated files
+target/
+*.class
+
+# IDE files
+.vscode/
+.idea/
+*.iml
+
+# Local database credentials
+src/main/resources/db.properties
+
+# Database backup containing local test data
+database/college_banking_db_backup.sql
+
+# Local archives and logs
+*.zip
+*.log
+
+# Operating-system files
+.DS_Store
+Thumbs.db
